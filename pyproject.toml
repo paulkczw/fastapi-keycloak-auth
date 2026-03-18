@@ -20,7 +20,7 @@ pytest-cov = ">=7.0.0,<8.0.0"
 pytest-mock = ">=3.15.1,<4.0.0"
 
 [tool.poetry.group.development.dependencies]
-uvicorn = ">=0.40.0,<0.41.0"
+uvicorn = ">=0.40.0,<0.43.0"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
